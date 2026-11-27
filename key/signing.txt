@@ -1,0 +1,6 @@
+release {
+            storeFile file('uxqmdoi.jks')
+            storePassword '123456'
+            keyAlias 'votys'
+            keyPassword '123456'
+        }
